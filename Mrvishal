@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>UK Reward Check</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f6f8;
+      text-align: center;
+      padding: 20px;
+    }
+    .box {
+      background: white;
+      max-width: 420px;
+      margin: auto;
+      padding: 25px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    h1 {
+      color: #111;
+      font-size: 24px;
+    }
+    .flag {
+      font-size: 28px;
+    }
+    .btn {
+      background: #28a745;
+      color: white;
+      padding: 15px;
+      text-decoration: none;
+      display: block;
+      border-radius: 5px;
+      font-size: 18px;
+      margin-top: 20px;
+    }
+    .note {
+      font-size: 12px;
+      color: #666;
+      margin-top: 15px;
+    }
+  </style>
+</head>
+<body>
+
+<div class="box">
+  <div class="flag">🇬🇧</div>
+  <h1>UK Residents Are Checking This Reward Today</h1>
+
+  <p>Limited reward opportunity available for users in the United Kingdom.</p>
+
+  <p><strong>✔ Age 18+</strong><br>
+     <strong>✔ UK IP Required</strong><br>
+     <strong>✔ Limited Slots</strong></p>
+
+  <a class="btn" href="YOUR_OGADS_LINK_HERE">Check Eligibility →</a>
+
+  <p class="note">
+    This promotion is not guaranteed. Availability depends on eligibility and location.
+  </p>
+</div>
+
+</body>
+</html>
